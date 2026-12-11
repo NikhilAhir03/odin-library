@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+  background-color: #f3f4f6;
+}
+
+/* ===== Header ===== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #1e3a5f;
+  color: #ffffff;
+}
+
+.header h1 {
+  margin: 0;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  padding: 8px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #1f2937;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #f3f4f6;
+}
+
+.btn-primary {
+  border-color: #f59e0b;
+  background-color: #f59e0b;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.btn-primary:hover {
+  background-color: #d97706;
+}
+
+.btn-danger {
+  border-color: #dc2626;
+  color: #dc2626;
+}
+
+.btn-danger:hover {
+  background-color: #fee2e2;
+}
+
+/* ===== Library ===== */
+main {
+  padding: 24px 40px;
+}
+
+.summary {
+  margin: 0 0 16px;
+  color: #4b5563;
+}
+
+.library {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.book-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+  border-top: 6px solid #9ca3af;
+  border-radius: 8px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.book-card.is-read {
+  border-top-color: #16a34a;
+}
+
+.book-card h3 {
+  margin: 0;
+}
+
+.book-card p {
+  margin: 0;
+  color: #4b5563;
+}
+
+.status {
+  font-weight: bold;
+}
+
+.book-card.is-read .status {
+  color: #16a34a;
+}
+
+.card-buttons {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+.empty-message {
+  color: #6b7280;
+}
+
+/* ===== New book dialog ===== */
+.book-dialog {
+  width: min(400px, 90vw);
+  padding: 24px;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.book-dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.book-dialog h2 {
+  margin-top: 0;
+}
+
+.book-dialog form {
+  display: flex;
+  flex-direction: column;
+}
+
+.book-dialog label {
+  margin-top: 12px;
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+.book-dialog input[type="text"],
+.book-dialog input[type="number"] {
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: normal !important;
+}
+
+.dialog-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 20px;
+}
